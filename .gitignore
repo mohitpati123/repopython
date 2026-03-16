@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# SQLite database
+users.db
+
+# Environments
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
